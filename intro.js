@@ -1,0 +1,1 @@
+console.log("jimmy miracle", 18, "python");
